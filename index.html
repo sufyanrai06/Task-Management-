@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskFlow Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2 class="title">⚡ TaskFlow Pro</h2>
+
+<!-- INPUT PANEL -->
+<div class="panel">
+  <input id="text" placeholder="Task name">
+  <input id="tag" placeholder="Tag">
+
+  <select id="priority">
+    <option value="low">Low</option>
+    <option value="medium">Medium</option>
+    <option value="high">High</option>
+  </select>
+
+  <button onclick="add('todo')">Add Task</button>
+  <button onclick="add('draft')">Save Draft</button>
+</div>
+
+<!-- BOARD -->
+<div class="board">
+
+  <div class="column" id="draft"></div>
+  <div class="column" id="todo"></div>
+  <div class="column" id="progress"></div>
+  <div class="column" id="done"></div>
+  <div class="column" id="trash"></div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

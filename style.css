@@ -1,0 +1,67 @@
+body{
+  margin:0;
+  font-family:system-ui;
+  background:#0b1220;
+  color:white;
+}
+
+.title{
+  padding:10px;
+}
+
+.panel{
+  display:flex;
+  gap:10px;
+  padding:10px;
+  flex-wrap:wrap;
+}
+
+input,select,button{
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #333;
+  background:#111827;
+  color:white;
+}
+
+button{
+  background:#6366f1;
+  cursor:pointer;
+}
+
+.board{
+  display:flex;
+  gap:10px;
+  padding:10px;
+  flex-wrap:wrap;
+}
+
+.column{
+  flex:1;
+  min-width:220px;
+  background:#111827;
+  padding:10px;
+  border-radius:10px;
+  min-height:300px;
+}
+
+.task{
+  background:#0f172a;
+  margin:8px 0;
+  padding:10px;
+  border-radius:8px;
+  display:flex;
+  justify-content:space-between;
+  cursor:pointer;
+  border-left:5px solid gray;
+}
+
+.low{border-left-color:green}
+.medium{border-left-color:orange}
+.high{border-left-color:red}
+
+small{opacity:0.7}
+
+button.small{
+  background:red;
+}
